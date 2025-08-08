@@ -1,0 +1,181 @@
+.desktop-2 * {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    margin: 0;
+}
+  .desktop-2 {
+    background: #72b7d5;
+    height: 934px;
+    position: relative;
+    overflow: hidden;
+  }
+  .mama-tabang-anak-pwd-1 {
+    width: 1439.17px;
+    height: 785px;
+    position: absolute;
+    left: 0px;
+    top: 149px;
+    object-fit: cover;
+    aspect-ratio: 1439.17/785;
+  }
+  .rectangle-1 {
+    background: #4da2f0;
+    width: 1440px;
+    height: 149px;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+  }
+  .unilearn-logo-removebg-preview-1 {
+    width: 134px;
+    height: 134px;
+    position: absolute;
+    left: 57px;
+    top: 11px;
+    object-fit: cover;
+    aspect-ratio: 1;
+  }
+  .account-circle {
+    width: 67px;
+    height: 66px;
+    position: absolute;
+    left: 1320px;
+    top: 41px;
+    overflow: visible;
+  }
+  .unlock-your-child-s-potential-with-unilearn {
+    color: rgba(67, 67, 67, 0.95);
+    text-align: left;
+    font-family: "GasoekOne-Regular", sans-serif;
+    font-size: 50px;
+    font-weight: 400;
+    position: absolute;
+    left: 170px;
+    top: 436px;
+    width: 1422px;
+    height: 69px;
+  }
+  .frame-2 {
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    left: 1197px;
+    top: 518px;
+    overflow: hidden;
+  }
+  .rectangle-9 {
+    background: #0086f4;
+    border-radius: 20px;
+    width: 201px;
+    height: 70px;
+    position: absolute;
+    left: 283px;
+    top: 583px;
+  }
+  .rectangle-11 {
+    background: #0086f4;
+    border-radius: 20px;
+    width: 201px;
+    height: 70px;
+    position: absolute;
+    left: 283px;
+    top: 583px;
+  }
+  .rectangle-12 {
+    background: #0086f4;
+    border-radius: 20px;
+    width: 201px;
+    height: 70px;
+    position: absolute;
+    left: 284px;
+    top: 793px;
+  }
+  .rectangle-10 {
+    background: #0086f4;
+    border-radius: 20px;
+    width: 201px;
+    height: 70px;
+    position: absolute;
+    left: 918px;
+    top: 583px;
+  }
+  .rectangle-13 {
+    background: #0086f4;
+    border-radius: 20px;
+    width: 201px;
+    height: 70px;
+    position: absolute;
+    left: 918px;
+    top: 589px;
+  }
+  .rectangle-14 {
+    background: #0086f4;
+    border-radius: 20px;
+    width: 201px;
+    height: 70px;
+    position: absolute;
+    left: 917px;
+    top: 795px;
+  }
+  .colors {
+    color: #ffffff;
+    text-align: left;
+    font-family: var(
+      --single-line-body-base-font-family,
+      "Inter-Regular",
+      sans-serif
+    );
+    font-size: var(--single-line-body-base-font-size, 16px);
+    line-height: var(--single-line-body-base-line-height, 100%);
+    font-weight: var(--single-line-body-base-font-weight, 400);
+    position: absolute;
+    left: 360px;
+    top: 610px;
+  }
+  .shapes {
+    color: #ffffff;
+    text-align: left;
+    font-family: var(
+      --single-line-body-base-font-family,
+      "Inter-Regular",
+      sans-serif
+    );
+    font-size: var(--single-line-body-base-font-size, 16px);
+    line-height: var(--single-line-body-base-line-height, 100%);
+    font-weight: var(--single-line-body-base-font-weight, 400);
+    position: absolute;
+    left: 359px;
+    top: 820px;
+  }
+  .hand-signs {
+    color: #ffffff;
+    text-align: left;
+    font-family: var(
+      --single-line-body-base-font-family,
+      "Inter-Regular",
+      sans-serif
+    );
+    font-size: var(--single-line-body-base-font-size, 16px);
+    line-height: var(--single-line-body-base-line-height, 100%);
+    font-weight: var(--single-line-body-base-font-weight, 400);
+    position: absolute;
+    left: 980px;
+    top: 608px;
+  }
+  .letters {
+    color: #ffffff;
+    text-align: left;
+    font-family: var(
+      --single-line-body-base-font-family,
+      "Inter-Regular",
+      sans-serif
+    );
+    font-size: var(--single-line-body-base-font-size, 16px);
+    line-height: var(--single-line-body-base-line-height, 100%);
+    font-weight: var(--single-line-body-base-font-weight, 400);
+    position: absolute;
+    left: 989px;
+    top: 822px;
+  }
+  

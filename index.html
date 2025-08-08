@@ -1,0 +1,303 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <div class="header1">
+            <img src="./images/unilearn_logo-removebg-preview 2.png" alt="">
+        </div>
+    </div>
+    <div class="wrapper-img">
+            <div class="button">
+                <button>Get Started</button>
+            </div>
+            <div class="unlock">
+                <h2>Unlock Your Childs Potential with Unilearn</h2>
+            </div>
+    </div>
+    <div class="para">
+        <div>
+            <p>Welcome to Unilearn, your trusted online education platform dedicated to <br>
+                supporting grade school students with diverse learning needs. <br>
+                At Unilearn, we believe that every child deserves the opportunity to learn and <br>
+                thrive. Our specially designed educational resources cater to students with various <br>
+                disorders, providing them a nurturing space to succeed academically. Join our <br>
+                community and unlock the full potential of every learner, ensuring a brighter future <br>
+                for all. <br>
+                Explore our engaging courses and resources tailored specifically for students who <br>
+                may face challenges in traditional learning environments.</p>
+        </div>
+           <div class="fotter1">
+                <div class="fotter2">
+                    <p class="visit">Visit us: www.unilearn.com</p>
+                </div>
+                <div class="fotter3">
+                    <p class="about">About us</p>
+                </div>
+        </div>
+    </div>
+
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unilearn</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            padding: 0;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .header1 {
+            background-color: #4DA2F0;
+            display: flex;
+            padding: 1rem 0;
+        }
+
+        .header1 img {
+            margin-left: 2rem;
+            width: 134px;
+            height: auto;
+        }
+
+        .wrapper-img {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-image: url("./images/mama\ tabang\ anak\ pwd\ 2.png");
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            position: relative;
+        }
+
+        .wrapper-img::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: rgba(0, 0, 0, 0.3);
+        }
+
+        .button a {
+            padding: 1rem;
+            margin-top: 40rem;
+            background-color: #0086F4;
+            border: 0;
+            border-radius: 20px;
+            padding-left: 6rem;
+            padding-right: 6rem;
+            font-size: 20px;
+            color: rgb(255, 255, 255);
+            cursor: pointer;
+            transition: background-color 0.3s;
+            position: relative;
+            z-index: 1;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .button a:hover {
+            background-color: #0066C4;
+        }
+
+        .unlock h2 {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 50px;
+            color: rgba(255, 255, 255, 0.9);
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            padding: 0 2rem;
+        }
+
+        .para p {
+            color: white;
+            font-size: 40px;
+            margin-left: 4rem;
+            align-items: center;
+            justify-content: center;
+            width: calc(100% - 8rem);
+            line-height: 1.4;
+        }
+
+        .para {
+            background-color: #72B7D5;
+            padding-bottom: 3rem;
+            padding-top: 3rem;
+        }
+
+        .fotter1 {
+            background-color: white;
+            display: flex;
+            justify-content: space-between;
+            width: 100%;
+            padding: 4rem;
+            box-sizing: border-box;
+        }
+
+        .fotter2 a, .fotter3 a {
+            color: black;
+            font-size: 24px;
+            cursor: pointer;
+            transition: color 0.3s;
+            text-decoration: none;
+        }
+
+        .fotter2 a:hover, .fotter3 a:hover {
+            color: #0086F4;
+        }
+
+        .fotter3 a {
+            margin-right: 4rem;
+        }
+
+        @media (max-width: 1024px) {
+            .unlock h2 {
+                font-size: 40px;
+            }
+            
+            .para p {
+                font-size: 32px;
+                margin-left: 3rem;
+                width: calc(100% - 6rem);
+            }
+            
+            .button a {
+                padding-left: 4rem;
+                padding-right: 4rem;
+                margin-top: 35rem;
+            }
+        }
+
+       
+        @media (max-width: 768px) {
+            .unlock h2 {
+                font-size: 32px;
+            }
+            
+            .para p {
+                font-size: 24px;
+                margin-left: 2rem;
+                width: calc(100% - 4rem);
+            }
+            
+            .button a {
+                padding: 1rem 3rem;
+                font-size: 18px;
+                margin-top: 30rem;
+            }
+            
+            .fotter1 {
+                flex-direction: column;
+                align-items: center;
+                gap: 2rem;
+                padding: 3rem 2rem;
+            }
+            
+            .fotter3 a {
+                margin-right: 0;
+            }
+            
+            .header1 img {
+                margin-left: 1rem;
+                width: 100px;
+            }
+        }
+
+     
+        @media (max-width: 480px) {
+            .unlock h2 {
+                font-size: 24px;
+                padding: 0 1rem;
+            }
+            
+            .para p {
+                font-size: 18px;
+                margin-left: 1rem;
+                width: calc(100% - 2rem);
+                line-height: 1.5;
+            }
+            
+            .button a {
+                padding: 0.8rem 2rem;
+                font-size: 16px;
+                margin-top: 25rem;
+                border-radius: 15px;
+            }
+            
+            .header1 img {
+                width: 80px;
+            }
+            
+            .fotter2 a, .fotter3 a {
+                font-size: 18px;
+                text-align: center;
+            }
+        }
+
+        
+        @media (max-width: 360px) {
+            .unlock h2 {
+                font-size: 20px;
+            }
+            
+            .para p {
+                font-size: 16px;
+            }
+            
+            .button a {
+                padding: 0.7rem 1.5rem;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header1">
+        <img src="./images/unilearn_logo-removebg-preview 2.png" alt="Unilearn Logo">
+    </div>
+    
+    <div class="wrapper-img">
+        <div class="button">
+            <a href="1.html">Get Started</a>
+        </div>
+        <div class="unlock">
+            <h2>Unlock Your Child's Potential with Unilearn</h2>
+        </div>
+    </div>
+    
+    <div class="para">
+        <div>
+            <p>Welcome to Unilearn, your trusted online education platform dedicated to supporting grade school students with diverse learning needs.</p>
+        </div>
+        <div class="fotter1">
+            <div class="fotter2">
+                <a href="https://www.unilearn.com">Visit us: www.unilearn.com</a>
+            </div>
+            <div class="fotter3">
+                <a href="about.html">About us</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

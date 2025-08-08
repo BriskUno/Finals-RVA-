@@ -1,0 +1,152 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter-Regular", sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+
+.background-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  overflow: hidden;
+}
+
+.background-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  opacity: 0.9;
+}
+
+
+
+.header {
+  background: #4da2f0;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  padding: 0 2rem;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  width: 134px;
+  height: 134px;
+  object-fit: cover;
+  margin-right: 2rem;
+}
+
+.account-icon {
+  width: 96px;
+  height: 66px;
+  margin-left: auto;
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  position: relative;
+}
+
+.footer {
+  background: #fff9f9;
+  height: 128px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+  width: 100%;
+  position: fixed;
+  bottom: 0;
+}
+
+.footer-link {
+  color: #000;
+  font-size: clamp(1rem, 3vw, 2.5rem);
+  text-decoration: none;
+}
+
+
+@media (max-width: 1024px) {
+  .header {
+    padding: 0 1.5rem;
+  }
+  
+  .logo {
+    width: 100px;
+    height: 100px;
+  }
+  
+  .account-icon {
+    width: 80px;
+    height: 55px;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    height: 120px;
+    padding: 0 1rem;
+  }
+  
+  .logo {
+    width: 80px;
+    height: 80px;
+    margin-right: 1rem;
+  }
+  
+  .account-icon {
+    width: 70px;
+    height: 48px;
+  }
+  
+  .footer {
+    flex-direction: column;
+    justify-content: center;
+    height: auto;
+    padding: 1rem;
+    gap: 0.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    height: 100px;
+  }
+  
+  .logo {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .account-icon {
+    width: 50px;
+    height: 35px;
+  }
+  
+  .content-overlay {
+    min-height: calc(100vh - 100px - 128px);
+    margin-top: 100px;
+  }
+}

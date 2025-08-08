@@ -1,0 +1,187 @@
+/* Base Styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: sans-serif;
+  background: #72b7d5;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header Styles */
+.header {
+  background: #4da2f0;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  padding: 0 2rem;
+  width: 100%;
+}
+
+.logo {
+  width: 134px;
+  height: 134px;
+  object-fit: cover;
+  margin-right: 2rem;
+}
+
+.account-icon {
+  width: 96px;
+  height: 66px;
+  margin-left: auto;
+}
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 1rem;
+  width: 100%;
+}
+
+.page-title {
+  color: #000;
+  font-family: "Unbounded-Regular", sans-serif;
+  font-size: clamp(2rem, 5vw, 3.125rem); /* 50px */
+  margin: 1rem 0 2rem;
+  text-align: center;
+}
+
+.hand-sign-container {
+  width: 100%;
+  max-width: 1008px;
+  margin: 2rem 0;
+  border: 1px solid #000;
+  aspect-ratio: 1008/1305;
+  position: relative;
+}
+
+.hand-sign-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.next-button {
+  width: 84px;
+  height: auto;
+  margin: 2rem 0;
+  cursor: pointer;
+  align-self: flex-end;
+  margin-right: 2rem;
+}
+
+/* Tagline & Footer */
+.tagline {
+  color: rgba(197, 240, 255, 0.9);
+  font-family: "GasoekOne-Regular", sans-serif;
+  font-size: clamp(1.5rem, 4vw, 3.125rem); /* 50px */
+  text-align: center;
+  margin: 2rem 0;
+  padding: 0 1rem;
+  max-width: 1422px;
+}
+
+.footer {
+  background: #fff9f9;
+  height: 128px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+  width: 100%;
+}
+
+.footer-link {
+  color: #000;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: clamp(1rem, 3vw, 2.5rem); /* 40px */
+  text-decoration: none;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 1024px) {
+  .header {
+    padding: 0 1.5rem;
+  }
+  
+  .logo {
+    width: 100px;
+    height: 100px;
+  }
+  
+  .account-icon {
+    width: 80px;
+    height: 55px;
+  }
+  
+  .hand-sign-container {
+    aspect-ratio: 3/4;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    height: 120px;
+    padding: 0 1rem;
+  }
+  
+  .logo {
+    width: 80px;
+    height: 80px;
+    margin-right: 1rem;
+  }
+  
+  .account-icon {
+    width: 70px;
+    height: 48px;
+  } 
+  .footer {
+    flex-direction: column;
+    justify-content: center;
+    height: auto;
+    padding: 1rem;
+    gap: 0.5rem;
+  }
+  
+  .footer-link {
+    text-align: center;
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    height: 100px;
+  }
+  
+  .logo {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .account-icon {
+    width: 60px;
+    height: 41px;
+  }
+  
+  .page-title {
+    font-size: 1.8rem;
+  }
+  
+  .tagline {
+    font-size: 1.5rem;
+  }
+  
+  .next-button {
+    width: 50px;
+    margin-right: 1rem;
+  }
+}

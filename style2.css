@@ -1,0 +1,169 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  font-family: sans-serif;
+  background: #72b7d5;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+
+.header {
+  background: #4da2f0;
+  height: 149px;
+  display: flex;
+  align-items: center;
+  padding: 0 2rem;
+  position: relative;
+}
+
+.logo {
+  width: 134px;
+  height: 134px;
+  object-fit: cover;
+  margin-right: 1rem;
+}
+
+.account-icon {
+  width: 96px;
+  height: 66px;
+  margin-left: auto;
+}
+
+
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 1rem;
+  max-width: 1440px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.section-title {
+  color: #000000;
+  font-family: "Unbounded-Regular", sans-serif;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.image-container {
+  width: 100%;
+  max-width: 1160px;
+  margin-bottom: 2rem;
+  border: 1px solid #000;
+}
+
+.image-container img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+.tagline {
+  color: rgba(197, 240, 255, 0.9);
+  font-family: "GasoekOne-Regular", sans-serif;
+  font-size: 2rem;
+  text-align: center;
+  margin: 2rem 0;
+  padding: 0 1rem;
+  max-width: 1422px;
+}
+
+
+.footer {
+  background: #fff9f9;
+  height: 128px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+  width: 100%;
+}
+
+.footer-link {
+  color: #000000;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 1.5rem;
+  text-decoration: none;
+}
+
+
+@media (max-width: 1200px) {
+  .section-title {
+    font-size: 2rem;
+  }
+  
+  .tagline {
+    font-size: 1.5rem;
+  }
+  
+  .footer-link {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    height: 100px;
+    padding: 0 1rem;
+  }
+  
+  .logo {
+    width: 80px;
+    height: 80px;
+  }
+  
+  .account-icon {
+    width: 60px;
+    height: 40px;
+  }
+  
+  .section-title {
+    font-size: 1.5rem;
+  }
+  
+  .tagline {
+    font-size: 1.2rem;
+  }
+  
+  .footer {
+    flex-direction: column;
+    justify-content: center;
+    height: auto;
+    padding: 1rem;
+  }
+  
+  .footer-link {
+    font-size: 1rem;
+    margin: 0.5rem 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    height: 80px;
+  }
+  
+  .logo {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .section-title {
+    font-size: 1.2rem;
+  }
+  
+  .tagline {
+    font-size: 1rem;
+  }
+}
